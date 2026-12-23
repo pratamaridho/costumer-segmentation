@@ -10,14 +10,14 @@ Kampanye promosi massal yang sama untuk semua pelanggan boros biaya dan membuat 
 
 ## Hasil
 
-Dari 5.852 pelanggan unik (total pendapatan sekitar €17,07 juta), model membentuk 4 segmen:
+Dari 5.852 pelanggan unik (total pendapatan sekitar £17,07 juta), model membentuk 4 segmen:
 
 | Segmen | Pelanggan | % Pelanggan | % Pendapatan | Recency (hari) | Frequency | Monetary (rata-rata) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| VIP | 340 | 5,8% | 30,4% | 2 | 24 | €15.237 |
-| Loyalist | 1.195 | 20,4% | 50,0% | 67 | 14 | €7.146 |
-| At Risk | 2.225 | 38,0% | 16,2% | 179 | 4 | €1.244 |
-| Lost | 2.092 | 35,7% | 3,4% | 331 | 1 | €278 |
+| VIP | 340 | 5,8% | 30,4% | 2 | 24 | £15.237 |
+| Loyalist | 1.195 | 20,4% | 50,0% | 67 | 14 | £7.146 |
+| At Risk | 2.225 | 38,0% | 16,2% | 179 | 4 | £1.244 |
+| Lost | 2.092 | 35,7% | 3,4% | 331 | 1 | £278 |
 
 Temuan utama: segmen At Risk dan Lost mencakup sekitar 74% pelanggan tetapi hanya menyumbang sekitar 20% pendapatan, sedangkan VIP dan Loyalist menghasilkan sekitar 80% pendapatan. Prioritas anggaran: selamatkan At Risk sebelum menjadi Lost, perlakukan VIP sebagai aset eksklusif, dan lakukan win-back yang selektif untuk Lost.
 
@@ -54,6 +54,14 @@ Temuan utama: segmen At Risk dan Lost mencakup sekitar 74% pelanggan tetapi hany
 
 3. Buka notebook, lalu ubah sel **DATA COLLECTION** agar membaca file CSV lokal, misalnya `pd.read_csv("online_retail_II.csv")`. Versi asli membaca dataset dari tautan Google Drive.
 4. Jalankan seluruh sel secara berurutan.
+
+## Keterbatasan
+
+- **Batas antarsegmen tidak sepenuhnya tegas.** Silhouette 0,400 menunjukkan sebagian pelanggan berada di perbatasan dua segmen.
+- **Data lama dari satu toko.** Transaksinya berasal dari satu peritel online di Inggris, Desember 2009 sampai Desember 2011, dan banyak pelanggannya pedagang grosir. Hasilnya tidak bisa langsung dipakai untuk toko lain.
+- **Hanya memakai tiga variabel.** Segmentasi memakai RFM saja, tanpa jenis produk, demografi, atau respons terhadap promosi.
+- **Rekomendasi belum diuji.** Estimasi ROI, nilai pelanggan, saran diskon, dan anggaran berasal dari aturan yang kami tetapkan, bukan hasil kampanye nyata.
+- **Simbol mata uang di dashboard keliru.** Dashboard menampilkan €, sedangkan harga di dataset asli tercatat dalam pound sterling (£). Angkanya tidak dikonversi.
 
 ## Dashboard
 
